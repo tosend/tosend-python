@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tosend"
-version = "1.2.0"
+version = "1.2.1"
 description = "Official Python SDK for toSend, a transactional email service with a REST API and SMTP relay"
 readme = "README.md"
 license = {text = "MIT"}
